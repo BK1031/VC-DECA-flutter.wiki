@@ -31,7 +31,7 @@ Running the android version shouldn't require any additional setup as long as yo
 
 ## Contributing
 
-If you would like to contribute to this repository or provide feedback, check out the guidelines [here](CONTRIBUTING.md).
+If you would like to contribute to this repository or provide feedback, check out the guidelines [here](Contributing).
 
 #### Contributors
 - Bharat Kathi
@@ -45,10 +45,6 @@ If you would like to contribute to this repository or provide feedback, check ou
 - Andrew Zhang
 - Thomas Liang
 - Kashyap Chaturvedula
-
-## License
-
-© Bharat Kathi 2018. Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
 
 ###### *Powered by*
 [![](https://github.com/BK1031/ImageAssets/blob/master/Firebase.png)](https://firebase.com)
