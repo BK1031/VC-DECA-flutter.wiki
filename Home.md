@@ -29,10 +29,6 @@ If you are being going to run the iOS version, make sure to open `Runner.xcworks
 
 Running the android version shouldn't require any additional setup as long as you are just using the emulator.
 
-## Release History
-
-Full release history can be found on the Releases page.
-
 ## Contributing
 
 If you would like to contribute to this repository or provide feedback, check out the guidelines [here](CONTRIBUTING.md).
