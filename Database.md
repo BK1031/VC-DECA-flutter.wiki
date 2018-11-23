@@ -35,8 +35,14 @@ The key in this JSON is automatically generated via the Firebase `childByAutoId`
 vc-deca
 |-- alerts
     |-- -LOJEg05sh4Pr7a_1Pat
-        |-- 
+        |-- title: "Meeting Reminder"
+        |-- date: "08/10/2018 09:18"
+        |-- body: "Hey guys, this is just a reminder about our meeting today!"
 ```
+
+### Chat
+
+The chat system on the app 
 
 ###### *Powered By:*
 [![](https://github.com/BK1031/ImageAssets/blob/master/Firebase.png)](https://firebase.com)
