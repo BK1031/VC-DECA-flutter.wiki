@@ -1,5 +1,3 @@
-# VC DECA Firebase
-
 We use the Firebase platform for all the backend needs of the VC DECA app. You can access the Firebase Project [here](https://vc-deca.firebaseio.com).
 
 ## Data Structure
