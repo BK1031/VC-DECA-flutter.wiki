@@ -1,4 +1,4 @@
-We use the Firebase platform for all the backend needs of the VC DECA app. You can access the Firebase Project [here](https://vc-deca.firebaseio.com).
+We use the Firebase platform for all the backend hosting needs of the VC DECA app. You can access the Firebase Project [here](https://vc-deca.firebaseio.com). For more information on the actual backend code running on the server, check out the [Backend](Backend) page.
 
 ## Data Structure
 
@@ -42,4 +42,10 @@ vc-deca
 
 ### Chat
 
-The chat system on the app 
+The chat system on the app
+
+### Conferences
+
+### Events
+
+### Users
