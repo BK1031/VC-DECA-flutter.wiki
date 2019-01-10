@@ -49,6 +49,3 @@ If you would like to contribute to this repository or provide feedback, check ou
 - Andrew Zhang
 - Thomas Liang
 - Kashyap Chaturvedula
-
-###### *Powered by*
-[![](https://github.com/BK1031/ImageAssets/blob/master/Firebase.png)](https://firebase.com)
