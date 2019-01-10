@@ -1,4 +1,4 @@
-We use the Firebase platform for all the backend hosting needs of the VC DECA app. You can access the Firebase Project [here](https://vc-deca.firebaseio.com). For more information on the actual backend code running on the server, check out the [Backend](Backend) page.
+We use the Firebase platform for all the backend hosting needs of the VC DECA app. You can access the Firebase Project [here](https://vc-deca.firebaseio.com). For more information on the actual backend code running on the server, check out the [Backend](https://github.com/Equinox-Initiative/VC-DECA-flutter/wiki/Backend/) page.
 
 ## Data Structure
 
