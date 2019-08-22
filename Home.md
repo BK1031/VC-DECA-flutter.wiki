@@ -43,9 +43,8 @@ If you would like to contribute to this repository or provide feedback, check ou
 - Myron Chan
     - UI/UX Design
     - Icon Design
+- Andrew Zhang
+    - Documentation
 
 #### Beta Testers
-
-- Andrew Zhang
-- Thomas Liang
 - Kashyap Chaturvedula
